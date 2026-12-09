@@ -12,6 +12,7 @@ Chaque action quotidienne — fitness, étude, sommeil, lecture — permet :
 - de gagner de l’**XP**  
 - de monter de **niveau**  
 - d’agrandir une **colonie de fourmis** (1 niveau = 1 fourmi)  
+- d’obtenir un **streak dédié** par catégorie (4 streaks indépendants)  
 - d’obtenir des **badges**  
 - de visualiser un **historique des activités (log history)**
 
@@ -29,7 +30,8 @@ L’objectif : rendre la discipline et la productivité **engagées, motivantes 
   - **Study**
   - **Sleep**
   - **Book**  
-- Une planète en **pixel art** représentant la colonie   
+- Une planète en **pixel art** représentant la colonie  
+- Les streaks individuels pour chaque catégorie  
 - Accès aux badges débloqués
 
 ---
@@ -56,6 +58,7 @@ Un écran dédié qui affiche :
 - la date et l’heure  
 - la mission associée  
 - l’XP gagné  
+- les streaks mis à jour  
 
 Cela permet à l’utilisateur de suivre concrètement ses efforts.
 
@@ -66,6 +69,10 @@ Cela permet à l’utilisateur de suivre concrètement ses efforts.
 - Changer l’âge  
 - Activer/désactiver les **notifications**  
 - Bouton : **Test Notification now**  
+- Gestion multi-profils via LocalStorage  
+- (Fonctionnalité Biomes désactivée pour cette version)
+
+> ❗ Les styles de badges et les biomes seront ajoutés dans une version future.
 
 ---
 
@@ -95,6 +102,7 @@ L’application utilise **du LocalStorage** (fichiers locaux + SharedPreferences
 - l'XP  
 - les niveaux  
 - les quêtes complétées  
+- les streaks  
 - les notifications activées  
 - le log history complet
 
@@ -105,19 +113,28 @@ Aucun backend n’est utilisé : l’app est **offline-first**.
 ## 🔢 **Logique XP / Level**
 
 ### XP par niveau (progression doublée)  
-```
+\`\`\`
 Level 1 = 10 XP
 Level 2 = 20 XP
 Level 3 = 40 XP
 Level 4 = 80 XP
 ...
-```
+\`\`\`
 
 ### Taille de colonie  
-```
+\`\`\`
 Colony size = level
-```
+\`\`\`
 
+### Streaks  
+Chaque catégorie possède un streak séparé :
+
+- 1 streak **Fitness**  
+- 1 streak **Study**  
+- 1 streak **Sleep**  
+- 1 streak **Book**
+
+Chaque complétion augmente uniquement le streak de la mission correspondante.
 
 ---
 
@@ -224,6 +241,13 @@ app/
  │
  └── build.gradle.kts
 ```
+
+---
+
+# 🙏 **Remerciement**
+
+Image by <a href="https://pixabay.com/users/oj-creator-25360413/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=7411858">OJ-Creator</a> 
+from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=7411858">Pixabay</a>
 
 ---
 
