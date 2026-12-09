@@ -209,35 +209,37 @@ Les tests ont été réalisés sur les **téléphones mobiles réels** des membr
 
 ## 📁 Structure du projet
 
-```text
+```
 app/
  ├── src/
- │    └── main/
- │         ├── java/com/example/trakant/
- │         │       ├── MainActivity.kt
- │         │       ├── NotificationLogic.kt
- │         │       ├── UserManager.kt
- │         │       ├── AppDatabase.kt
- │         │       ├── models/
- │         │       │     ├── Quest.kt
- │         │       │     ├── QuestType.kt
- │         │       │     ├── UserData.kt
- │         │       ├── ui/
- │         │       │     ├── HomeScreen.kt
- │         │       │     ├── QuestScreen.kt
- │         │       │     ├── SettingsScreen.kt
- │         │       │     ├── GraphsScreen.kt
- │         │       │     ├── LogHistoryScreen.kt (si séparé)
- │         │
- │         ├── assets/
- │         │       ├── game_data.json   (config des quêtes & missions)
- │         │
- │         └── res/
- │               ├── drawable/
- │               ├── mipmap/           (icône de l’app générée via ChatGPT)
- │               └── values/
+ │   └── main/
+ │        ├── java/com/example/trakant/
+ │        │      ├── MainActivity.kt
+ │        │      ├── NotificationLogic.kt
+ │        │      ├── TrakAntComponents.kt
+ │        │      ├── TrakAntData.kt
+ │        │      └── ui/theme/          (thème Jetpack Compose)
+ │        │
+ │        ├── java/com/example/trakant/assets/
+ │        │      ├── game_data.json     (config des quêtes & missions)
+ │        │      ├── house_lvl_1.png
+ │        │      ├── house_lvl_2.png
+ │        │      ├── house_lvl_3.png
+ │        │      ├── house_lvl_4.png
+ │        │      └── pixel_ant.png      (pixel art de la fourmi)
+ │        │
+ │        └── res/
+ │              ├── drawable/           (ressources graphiques diverses)
+ │              ├── mipmap-anydpi-v26/
+ │              ├── mipmap-hdpi/
+ │              ├── mipmap-mdpi/
+ │              ├── mipmap-xhdpi/
+ │              ├── mipmap-xxhdpi/
+ │              ├── mipmap-xxxhdpi/     (icônes de l’app)
+ │              ├── values/             (couleurs, thèmes, strings, etc.)
+ │              └── xml/
  │
- └── build.gradle
+ └── build.gradle.kts
 ```
 
 ---
